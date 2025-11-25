@@ -1,0 +1,321 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:poppins, sans-serif;
+  line-height: 2rem;
+}
+
+body{
+    background-color: black;
+}
+.page{
+    background-color: black;
+}
+
+.page1{
+    width: 100%;
+    height: 800px;
+    padding: 100px;
+    background-color: white;
+    margin-bottom: 15px;
+}
+
+.page2{
+    width: 100%;
+    height: 1300px;
+    padding: 100px;
+    background-color: white;
+     margin-bottom: 15px;
+}
+
+.page3{
+    width: 100%;
+    height: 1000px;
+    padding: 100px;
+    background-color: white;
+     margin-bottom: 15px;
+}
+
+.page4{
+    width: 100%;
+    height: 800px;
+    padding: 100px;
+    background-color: white;
+     margin-bottom: 15px;
+}
+
+.page5{
+    width: 100%;
+    height: 1000px;
+    padding: 100px;
+    background-color: white;
+     margin-bottom: 15px;
+}
+
+.page6{
+    width: 100%;
+    height: 700px;
+    padding: 100px;
+    background-color: white;
+     margin-bottom: 15px;
+}
+
+.font{
+    margin-bottom: 25px;
+}
+h1{
+    font-size: 36px;
+    margin-bottom: 30px;
+    font-weight: 500;
+    color: rgb(55, 84, 187);
+}
+
+h3{
+    font-weight: 400;
+    font-size: 24px;
+}
+
+h2{
+    font-size: 26px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+p{
+    font-size: 22px;
+    font-weight: 300;
+    color: rgb(80, 77, 77);
+}
+
+.boxes img{
+    width: 250px;
+    height: auto;
+}
+
+.boxes{
+    padding: 15px 10px;
+    position: relative;
+}
+
+.box1{
+    width: 350px;
+    position: absolute;
+    left: 10px;
+}
+
+.box2{
+  width: 350px;
+    position: absolute;
+    left: 410px; 
+
+}
+
+.box3{
+    width: 350px;
+    position: absolute;
+    right: 0;
+    top: 20px;
+
+}
+
+.characterboxes{
+   position: relative;
+   width: 1200px;
+   height: 500px;
+}
+
+.part2{
+   position: relative;
+   background-color: lightpink;
+   height: 600px;
+}
+.character{
+    width: 400px;
+    position: absolute;
+}
+
+.characterboxes img{
+     width: 300px;
+    height: auto;
+}
+
+.character2{
+    width: 500px;
+    position: absolute;
+    left: 800px;
+    bottom: 60px;
+}
+
+.btn{
+    border: 2px solid rgb(55, 84, 187);
+    background-color: white;
+    color: rgb(55, 84, 187);
+    padding: 5px 15px;
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.greybox{
+    padding: 20px 20px;
+    position: absolute;
+    right: 0;
+    width: 500px;
+    height: 600px;
+    background-color: rgb(240, 240, 240);
+}
+
+.greybox p{
+    margin-bottom: 50px;
+    font-size: 25px;
+}
+
+.picture img{
+    width: 800px;
+    height: 600px;
+    position: absolute;
+    left: 0;
+}
+
+.boxx{
+    width: 600px;
+    height: 350px;
+    padding: 40px;
+    border: 1px solid rgb(157, 175, 242)
+}
+
+.boxxes{
+    position: relative;
+}
+
+.boxx1{
+    position: absolute;
+    left: 0px;
+}
+
+.boxx2{
+    position: absolute;
+    left: 650px;
+}
+
+.boxx3{
+    position: absolute;
+    left: 0;
+    top: 350px;
+     margin-top: 20px;
+}
+
+.boxx4{
+    position: absolute;
+    left: 650px;
+    top: 350px;
+     margin-top: 20px;
+}
+
+.boxx span{
+    color: rgb(55, 84, 187);
+    font-weight: 500;
+}
+
+li{
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: 200;
+    color: rgb(80, 77, 77);
+}
+
+.app{
+    position: relative;
+    width: 1200px;
+    height: 800px;
+    margin-top: 50px;
+}
+
+.app img{
+    width: 180px;
+}
+
+.img-1{
+    position: absolute;
+   width: 200px;
+   top:38px
+   
+}
+
+.img-2{
+   position: absolute;
+    left: 250px;
+   width: 200px;
+   
+}
+
+.img-3{
+position: absolute;
+ left: 500px;
+   width: 200px;
+   
+}
+
+.img-4{
+    position: absolute;
+    left: 750px;
+   width: 200px;
+   top:38px
+   
+}
+
+.img-5{
+    position: absolute;
+    right: 0px;
+   width: 200px;
+   top:38px
+   
+}
+
+.otherbox img{
+    width: 150px;
+}
+
+.impact{
+    position: relative;
+    margin-bottom: 150px;
+    padding: 10px 20px;
+}
+
+.text{
+    position: absolute;
+    width: 800px;
+    right:150px;
+   
+}
+
+.pic{
+    position: absolute;
+    
+}
+
+.text-1{
+    width: 600px;
+    margin-bottom: 30px;
+}
+
+.impact-text{
+    position: absolute;
+    width: 800px;
+    left: 200px;
+}
+
+.impact-text{
+   
+    position: absolute;
+    width: 800px;
+    left: 200px;
+}
+
+.impact-text-1{
+    border: 2px solid rgb(55, 84, 187);
+    position: absolute;
+    width: 800px;
+    left: 200px;
+}
